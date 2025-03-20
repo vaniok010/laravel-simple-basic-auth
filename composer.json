@@ -1,0 +1,60 @@
+{
+    "name": "hryha/laravel-simple-basic-auth",
+    "description": "Basic auth for Laravel",
+    "keywords": [
+        "auth",
+        "basic auth",
+        "laravel",
+        "laravel basic auth",
+        "simple basic auth"
+    ],
+    "homepage": "https://github.com/vaniok010/laravel-simple-basic-auth",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ivan Hryha",
+            "email": "kobluchka@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Hryha\\SimpleBasicAuth\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Hryha\\SimpleBasicAuth\\Tests\\": "tests/"
+        }
+    },
+    "require": {
+        "php": "^8.2|^8.3|^8.4",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/http": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "ext-pdo": "*",
+        "orchestra/testbench": "^10.1",
+        "laravel/pint": "^1.21",
+        "larastan/larastan": "^3.2"
+    },
+    "scripts": {
+        "lint": "pint",
+        "test:lint": "pint --test",
+        "test:types": "phpstan analyse",
+        "test:unit": "phpunit",
+        "test": [
+            "@test:lint",
+            "@test:types",
+            "@test:unit"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Hryha\\SimpleBasicAuth\\SimpleBasicAuthServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

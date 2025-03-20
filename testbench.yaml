@@ -1,0 +1,12 @@
+laravel: '@testbench'
+
+providers:
+  - Hryha\SimpleBasicAuth\SimpleBasicAuthServiceProvider
+
+migrations: false
+seeders: false
+
+workbench:
+  start: '/'
+  install: true
+  welcome: true
