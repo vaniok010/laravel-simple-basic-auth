@@ -1,6 +1,13 @@
 # Simple Basic Auth for Laravel
 This package provides a middleware for **Basic Auth** without using a database
 
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/hryha/laravel-simple-basic-auth.svg)](https://packagist.org/packages/hryha/laravel-simple-basic-auth)
+[![Total Downloads](https://img.shields.io/packagist/dt/hryha/laravel-simple-basic-auth.svg)](https://packagist.org/packages/hryha/laravel-simple-basic-auth)
+[![PHP Version](https://img.shields.io/badge/PHP-8.2%2B-blue)](https://www.php.net/)
+[![Laravel Version](https://img.shields.io/badge/Laravel-11%2B-brightgreen)](https://laravel.com/)
+[![Software License](https://img.shields.io/badge/license-MIT-brightgreen.svg)](LICENSE.md)
+
+
 ## Installation
 Install the package via Composer:
 
